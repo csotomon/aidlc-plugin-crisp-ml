@@ -38,12 +38,23 @@ bun <tools-dir>/aidlc-plugin-build.ts . kiro          # genera dist/kiro-ide/
 bun <tools-dir>/aidlc-plugin-test.ts . --install <proyecto> --harness kiro
 ```
 
-Última verificación: validate sin errores, test `CLEAN` (0 drops, segunda composición idempotente).
+Tests de contenido del propio plugin (sin dependencias): `bun test tests/plugin.test.ts`.
+
+Última verificación (AI-DLC 2.11.5): validate sin errores y `aidlc-plugin-test` `CLEAN` en los siete
+arnés (claude, codex, copilot, cursor, opencode, kiro, kiro-v2), con 0 drops y segunda composición
+idempotente. En una composición real sobre Claude, `doctor` reporta 0 problemas y el paso que agrega
+el plugin a `requirements-analysis` queda antes de su Completion Handoff. Declara `core@>=2.11.5`.
+No se ha ejecutado un workflow completo con un agente.
+
+## Versionado
+
+Tags con la convención de AI-DLC: `crisp-ml--v<versión>` (por ejemplo `crisp-ml--v0.1.1`).
 
 ## Instalar en Kiro
 
 Kiro no tiene store de plugins: instalar es copiar archivos ejecutables, sin gate de confianza.
 Revisa el contenido y fija un tag antes de usarlo.
+El repo contiene el código fuente del plugin; `dist/` se genera con el build.
 
 ```bash
 cp -r dist/kiro-ide/.kiro <proyecto>/

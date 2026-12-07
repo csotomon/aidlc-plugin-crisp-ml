@@ -12,13 +12,13 @@ adds:
   requires_stage:
     - crisp-ml-business-data
 fragments:
-  - anchor: end-of-steps
+  - anchor: after-step:10
     order: 100
 ---
 
-## fragment: end-of-steps
+## fragment: after-step:10
 
-### Step (crisp-ml): Machine learning requirements
+### Step 10a (crisp-ml): Machine learning requirements
 
 When `crisp-ml-business-understanding` exists, make `requirements.md` consistent
 with it. Add non-functional requirements, each with an ID and a measurable
