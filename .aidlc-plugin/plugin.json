@@ -1,0 +1,23 @@
+{
+  "name": "crisp-ml",
+  "version": "0.1.0",
+  "description": "Builds a machine learning model with the CRISP-ML(Q) process model: Business and Data Understanding, Data Engineering, Model Engineering, Model Evaluation, Deployment, and Monitoring and Maintenance, with a requirements, risks and QA-methods check in every phase.",
+  "author": {
+    "name": "Camilo Soto Montoya"
+  },
+  "dependencies": [
+    "core"
+  ],
+  "aidlc": {
+    "rulesLevel": "team",
+    "contributes": {
+      "stages": "stages/",
+      "overlays": "contributions/",
+      "agents": "agents/",
+      "scopes": "scopes/",
+      "knowledge": "knowledge/",
+      "tools": "tools/",
+      "memory": "memory/"
+    }
+  }
+}
